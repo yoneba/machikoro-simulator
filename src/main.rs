@@ -148,7 +148,7 @@ impl Game {
     }
 
     fn roll(howmany: usize) -> (usize, usize) {
-        (rand::thread_rng().gen_range(1..=6), if howmany == 2 { rand::thread_rng().gen_range(1..=6) } else { 0 })
+        (rand::random_range(1..=6), if howmany == 2 { rand::random_range(1..=6) } else { 0 })
     }
 
     fn cast(&mut self, dice: (usize, usize)) {
